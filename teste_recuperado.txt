@@ -1,0 +1,2 @@
+Este é um teste do compressor de Huffman.
+O algoritmo deve comprimir e recuperar este texto corretamente.
